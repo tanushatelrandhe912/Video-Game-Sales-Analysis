@@ -3,4 +3,5 @@ pandas
 numpy
 plotly
 seaborn
-matplot.lib
+matplotlib
+
